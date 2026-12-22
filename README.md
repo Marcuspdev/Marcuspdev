@@ -45,7 +45,7 @@ Desenvolvedor Front-end focado em interfaces rápidas, responsivas e acessíveis
 ### Estatísticas do GitHub
 
 <div align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Marcuspdev&show_icons=true&theme=nord&include_all_commits=true&hide_border=true" alt="Estatísticas do GitHub de Marcus Paulo" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Marcuspdev&show_icons=true&theme=nord&include_all_commits=true&count_private=true&hide_border=true" alt="Estatísticas do GitHub de Marcus Paulo" />
   <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Marcuspdev&layout=compact&langs_count=8&theme=nord&hide_border=true" alt="Principais linguagens de Marcus Paulo" />
 </div>
 
