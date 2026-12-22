@@ -1,15 +1,13 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d1ff,100:0092ff&height=240&section=header&text=Marcus%20Paulo&fontSize=68&fontColor=ffffff&fontAlignY=38&fontStyle=bold&desc=Desenvolvedor%20Front-end&descSize=20&descAlignY=58&descColor=ffffffaa&animation=fadeIn&stroke=ffffff&strokeWidth=2" width="100%" alt="Banner de Marcus Paulo" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E3333,100:00E5FF&height=240&section=header&text=Marcus%20Paulo&fontSize=68&fontColor=ffffff&fontAlignY=38&fontStyle=bold&desc=Desenvolvedor%20Front-end&descSize=20&descAlignY=58&descColor=ffffffaa&animation=fadeIn&stroke=ffffff&strokeWidth=2" width="100%" alt="Banner de Marcus Paulo" />
 </div>
 
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=06b6d4&center=true&vCenter=true&width=640&lines=Construo+interfaces+web+r%C3%A1pidas+e+responsivas;HTML%2C+CSS%2C+JavaScript+e+UI+com+aten%C3%A7%C3%A3o+a+detalhes;Acessibilidade%2C+usabilidade+e+c%C3%B3digo+limpo" alt="Animação de digitação" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=06B6D4&center=true&vCenter=true&width=640&lines=Transformo+ideias+em+interfaces+responsivas;HTML%2C+CSS+e+JavaScript+na+pr%C3%A1tica;Sempre+aprendendo+algo+novo" alt="Transformo ideias em interfaces responsivas" />
   <br />
-  <img src="https://komarev.com/ghpvc/?username=Marcuspdev&color=06b6d4&style=flat-square" alt="Visualizações de perfil" />
-  <img src="https://img.shields.io/badge/Disponibilidade-Aberto%20a%20est%C3%A1gio%20e%20colabora%C3%A7%C3%B5es-3b82f6?style=flat-square" alt="Disponibilidade para colaborações e estágio" />
-  <img src="https://img.shields.io/badge/Natal-UTC%20%2D3-333?style=flat-square" alt="Localização em Natal, UTC-3" />
+  <img src="https://img.shields.io/badge/Aberto%20a%20est%C3%A1gio%20e%20colabora%C3%A7%C3%B5es-00E5FF?style=flat-square" alt="Aberto a estágio e colaborações" />
+  <img src="https://komarev.com/ghpvc/?username=Marcuspdev&color=0e7490&style=flat-square&label=Visitas" alt="Visitas ao perfil" />
+  <img src="https://img.shields.io/badge/Natal-UTC%20%2D3-155E63?style=flat-square" alt="Natal, UTC-3" />
 </div>
 
 ## 👋 Sobre mim
@@ -56,7 +54,7 @@ Sou estudante de Informática para Internet e desenvolvedor Front-end em formaç
 ## 📊 GitHub em números
 
 <div align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Marcuspdev&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0E3333&title_color=00E5FF&text_color=ffffff&icon_color=E6FF00" alt="Estatísticas do GitHub" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Marcuspdev&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0E3333&title_color=00E5FF&text_color=ffffff&icon_color=00E5FF" alt="Estatísticas do GitHub" />
   <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Marcuspdev&layout=compact&langs_count=8&hide_border=true&bg_color=0E3333&title_color=00E5FF&text_color=ffffff" alt="Linguagens mais usadas" />
 </div>
 
