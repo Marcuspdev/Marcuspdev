@@ -6,9 +6,10 @@
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=06b6d4&center=true&vCenter=true&width=640&lines=Construo+interfaces+web+r%C3%A1pidas+e+responsivas;HTML%2C+CSS%2C+JavaScript+e+UI+com+aten%C3%A7%C3%A3o+a+detalhes;Acessibilidade%2C+usabilidade+e+c%C3%B3digo+limpo" alt="Animação de digitação" />
   </a>
+  <br />
   <img src="https://komarev.com/ghpvc/?username=Marcuspdev&color=06b6d4&style=flat-square" alt="Visualizações de perfil" />
-  <img src="https://img.shields.io/badge/%F0%9F%94%B5%20Front-end%20%C2%B7%20Aberto%20a%20colabora%C3%A7%C3%B5es%20e%20est%C3%A1gio-3b82f6?style=flat-square" alt="Disponibilidade para colaborações e estágio" />
-  <img src="https://img.shields.io/badge/Natal%20%C2%B7%20UTC-3-333?style=flat-square" alt="Localização em Natal, UTC-3" />
+  <img src="https://img.shields.io/badge/Disponibilidade-Aberto%20a%20est%C3%A1gio%20e%20colabora%C3%A7%C3%B5es-3b82f6?style=flat-square" alt="Disponibilidade para colaborações e estágio" />
+  <img src="https://img.shields.io/badge/Natal-UTC%20%2D3-333?style=flat-square" alt="Localização em Natal, UTC-3" />
 </div>
 
 ### Sobre
@@ -48,11 +49,9 @@ Desenvolvedor Front-end focado em interfaces rápidas, responsivas e acessíveis
   <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Marcuspdev&layout=compact&langs_count=8&theme=nord&hide_border=true" alt="Principais linguagens de Marcus Paulo" />
 </div>
 
-> "Interfaces boas não gritam — elas funcionam sem atrito."
-
 ---
 
 <div align="center">
-  <sub>Feito com <a href="https://lebedevnet.github.io/ReadmeForge/">ReadmeForge</a> · <a href="https://github.com/Marcuspdev">github.com/Marcuspdev</a></sub>
+  <sub>"Interfaces boas não gritam — elas funcionam sem atrito."</sub>
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d1ff,100:0092ff&height=120&section=footer" width="100%" alt="Rodapé com efeito de onda" />
 </div>
