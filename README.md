@@ -12,46 +12,55 @@
   <img src="https://img.shields.io/badge/Natal-UTC%20%2D3-333?style=flat-square" alt="Localização em Natal, UTC-3" />
 </div>
 
-### Sobre
+## 👋 Sobre mim
 
-Desenvolvedor Front-end focado em interfaces rápidas, responsivas e acessíveis — de landing pages a aplicações web com HTML, CSS e JavaScript.
+Sou estudante de Informática para Internet e desenvolvedor Front-end em formação. Gosto de criar páginas rápidas, responsivas e fáceis de usar, cuidando dos detalhes do layout e da legibilidade do código.
 
-- 📍 **Localização** · Natal/RN, Brasil
-- 💼 **Experiência** · Desenvolvimento web prático com foco em Front-end (projetos acadêmicos, colaborações e produção em 2026)
-- 🎓 **Formação** · Técnico em Informática para Internet — IFRN (Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte)
-- 🔁 **Aprendizado** · Focado em motion design, acessibilidade, sistemas de design e fundamentos de back-end
-- ✨ **Curiosidade** · Já mergulhei em PRs, ajustes de layout e carrinhos em JavaScript em projetos colaborativos como o MixBite.
+- 📍 Natal/RN, Brasil
+- 🎓 Técnico em Informática para Internet no IFRN (em andamento)
+- 🌱 Estudando motion design, acessibilidade, design systems e fundamentos de back-end
+- 🤝 Experiência em equipe com pull requests, ajustes de layout e carrinho em JavaScript
 
-### Projetos em destaque
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0E3333,100:00E5FF&height=3" width="100%" alt="" />
 
-- [Restaurante MixBite](https://github.com/ArthurdevjuniorIA/Site-Mixbite-Restaurante) — Interface web para restaurante com cardápio, cards de lanches e fluxo de carrinho em JavaScript (colaboração em equipe).
-- [Projeto Android](https://github.com/Marcuspdev/projeto-android) — Página responsiva construída com foco em semântica HTML5 e estilização CSS3.
+## ✨ Projetos em destaque
 
-### Tecnologias
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🍔 MixBite</h3>
+      <p>Site de restaurante com cardápio, cards de lanches e carrinho em JavaScript. Projeto em equipe.</p>
+      <a href="https://github.com/ArthurdevjuniorIA/Site-Mixbite-Restaurante">Ver código →</a>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🎬 Missão do Slide</h3>
+      <p>Galeria de filmes favoritos feita com CSS Grid e responsiva com Media Queries.</p>
+      <a href="https://marcuspdev.github.io/My-responsive-teste/">Ver site →</a>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🤖 Projeto Android</h3>
+      <p>Página responsiva com foco em HTML5 semântico e estilização em CSS3.</p>
+      <a href="https://github.com/Marcuspdev/projeto-android">Ver código →</a>
+    </td>
+  </tr>
+</table>
 
-**Linguagens e marcação**
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0E3333,100:00E5FF&height=3" width="100%" alt="" />
 
-<img src="https://skillicons.dev/icons?i=python,js,html,css&theme=dark" alt="Python, JavaScript, HTML e CSS" />
+## 🛠️ Tecnologias
 
-**Ferramentas e design**
+<img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode,figma&theme=dark" alt="HTML, CSS, JavaScript, Python, Git, GitHub, VS Code e Figma" />
 
-<img src="https://skillicons.dev/icons?i=vscode,figma,git&theme=dark" alt="VS Code, Figma e Git" />
+**Idiomas:** Português (nativo) · Inglês (básico)
 
-### Idiomas
-
-- 🌐 **Português** · ![Nativo](https://img.shields.io/badge/-Nativo-00e87a?style=flat-square)
-- 🌐 **Inglês** · ![Básico](https://img.shields.io/badge/-B%C3%A1sico-3b82f6?style=flat-square)
-
-### Estatísticas do GitHub
+## 📊 GitHub em números
 
 <div align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Marcuspdev&show_icons=true&theme=nord&include_all_commits=true&count_private=true&hide_border=true" alt="Estatísticas do GitHub de Marcus Paulo" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Marcuspdev&layout=compact&langs_count=8&theme=nord&hide_border=true" alt="Principais linguagens de Marcus Paulo" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Marcuspdev&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0E3333&title_color=00E5FF&text_color=ffffff&icon_color=E6FF00" alt="Estatísticas do GitHub" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Marcuspdev&layout=compact&langs_count=8&hide_border=true&bg_color=0E3333&title_color=00E5FF&text_color=ffffff" alt="Linguagens mais usadas" />
 </div>
-
----
 
 <div align="center">
   <sub>"Interfaces boas não gritam — elas funcionam sem atrito."</sub>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d1ff,100:0092ff&height=120&section=footer" width="100%" alt="Rodapé com efeito de onda" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E3333,100:00E5FF&height=120&section=footer" width="100%" alt="" />
 </div>
