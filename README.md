@@ -34,6 +34,7 @@ Sou estudante de Informática para Internet e desenvolvedor Front-end em formaç
 - 📍 Natal/RN, Brasil
 - 🎓 Técnico em Informática para Internet no IFRN (em andamento)
 - 🤝 Experiência em equipe com pull requests, ajustes de layout e carrinho em JavaScript
+- 🌐 Português nativo e inglês básico
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0E3333,100:00FFFF&height=3" width="100%" alt="" />
 
@@ -139,11 +140,6 @@ Sou estudante de Informática para Internet e desenvolvedor Front-end em formaç
 - **JavaScript:** lógica e manipulação do DOM.
 - **Python:** lógica de programação, funções e tratamento de erros.
 - **Design de interfaces:** layout, cores e tipografia.
-
-**Idiomas**
-
-<img src="https://img.shields.io/badge/Portugu%C3%AAs%3A%20nativo-155E63?style=for-the-badge" alt="Português: nativo" />
-<img src="https://img.shields.io/badge/Ingl%C3%AAs%3A%20b%C3%A1sico-0891B2?style=for-the-badge" alt="Inglês: básico" />
 
 ## 📊 GitHub em números
 
