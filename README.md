@@ -75,13 +75,7 @@ Sou estudante de Informática para Internet e desenvolvedor Front-end em formaç
 
 ## 📂 Todos os projetos
 
-<details>
-<summary><b>🍔 MixBite</b></summary>
-<br />
-<p>Site de restaurante com cardápio, cards de lanches e carrinho em JavaScript. Projeto em equipe.</p>
-<p><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS3" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /></p>
-<a href="https://github.com/ArthurdevjuniorIA/Site-Mixbite-Restaurante">Ver código →</a> · <a href="https://arthurdevjunioria.github.io/MixBite/">Ver site →</a>
-</details>
+### 👤 Projetos individuais
 
 <details>
 <summary><b>🤖 Projeto Android</b></summary>
@@ -96,7 +90,17 @@ Sou estudante de Informática para Internet e desenvolvedor Front-end em formaç
 <br />
 <p>Exercícios e desafios do Curso de HTML5 e CSS3, do Curso em Vídeo, com o professor Gustavo Guanabara.</p>
 <p><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS3" /></p>
-<a href="https://github.com/Marcuspdev/projeto-android">Ver código →</a> · <a href="https://marcuspdev.github.io/projeto-android/">Ver site →</a>
+<a href="https://github.com/Marcuspdev/html-css">Ver código →</a> · <a href="https://marcuspdev.github.io/html-css/">Ver site →</a>
+</details>
+
+### 🤝 Projetos colaborativos
+
+<details>
+<summary><b>🍔 MixBite</b></summary>
+<br />
+<p>Site de restaurante com cardápio, cards de lanches e carrinho em JavaScript. Projeto em equipe.</p>
+<p><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS3" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /></p>
+<a href="https://github.com/ArthurdevjuniorIA/Site-Mixbite-Restaurante">Ver código →</a> · <a href="https://arthurdevjunioria.github.io/MixBite/">Ver site →</a>
 </details>
 
 <details>
@@ -104,7 +108,7 @@ Sou estudante de Informática para Internet e desenvolvedor Front-end em formaç
 <br />
 <p>Roadmap gamificado de Front-end inspirado em Stranger Things. Projeto em equipe, no qual cuidei da lógica em JavaScript e do DOM.</p>
 <p><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS3" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /></p>
-<a href="https://github.com/Marcuspdev/project-mission_level_up">Ver código →</a>
+<a href="https://github.com/Marcuspdev/project-mission_level_up">Ver código →</a> · <a href="https://marcuspdev.github.io/project-mission_level_up/">Ver site →</a>
 </details>
 
 <details>
@@ -112,6 +116,15 @@ Sou estudante de Informática para Internet e desenvolvedor Front-end em formaç
 <br />
 <p>Sistema em Python para controlar as toalhas de uma escola de natação. Projeto em equipe.</p>
 <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /></p>
+<a href="https://github.com/ArthurdevjuniorIA/Learning-Python-with-a-real-projects-in-classroom/tree/main/Sistema%20de%20Controle%20de%20Toalhas%20em%20uma%20Escola%20de%20Nata%C3%A7%C3%A3o">Ver código →</a>
+</details>
+
+<details>
+<summary><b>🎨 Meu Site, Minhas Regras</b></summary>
+<br />
+<p>Site sobre nós, criado em dupla na disciplina de Autoria Web para praticar tabela, formulário e vídeo. Depois do envio ao repositório, aprimorei o layout e o tornei responsivo.</p>
+<p><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS3" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /></p>
+<a href="https://github.com/Marcuspdev/project-my_site_my_rules">Ver código →</a> · <a href="https://marcuspdev.github.io/project-my_site_my_rules/">Ver site →</a>
 </details>
 
 ## 🛠️ Tecnologias
