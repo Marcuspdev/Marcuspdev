@@ -3,7 +3,10 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=06B6D4&center=true&vCenter=true&width=640&lines=Transformo+ideias+em+interfaces+responsivas;HTML%2C+CSS+e+JavaScript+na+pr%C3%A1tica;Sempre+aprendendo+algo+novo" alt="Transformo ideias em interfaces responsivas" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=00FFFF&center=true&vCenter=true&width=640&lines=Transformo+ideias+em+interfaces+responsivas;HTML%2C+CSS+e+JavaScript+na+pr%C3%A1tica;Sempre+aprendendo+algo+novo" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=0E7490&center=true&vCenter=true&width=640&lines=Transformo+ideias+em+interfaces+responsivas;HTML%2C+CSS+e+JavaScript+na+pr%C3%A1tica;Sempre+aprendendo+algo+novo" alt="Transformo ideias em interfaces responsivas" />
+  </picture>
   <br />
   <img src="https://img.shields.io/badge/%F0%9F%93%8D%20Natal%2C%20RN-0E7490?style=for-the-badge" alt="📍 Natal, RN" />
   <img src="https://img.shields.io/badge/%F0%9F%8E%93%20Em%20forma%C3%A7%C3%A3o-0E7490?style=for-the-badge" alt="🎓 Em formação" />
@@ -14,6 +17,16 @@
   <img src="https://komarev.com/ghpvc/?username=Marcuspdev&color=0e7490&style=for-the-badge&label=VISITAS" alt="Visitas ao perfil" />
 </div>
 
+## 🧭 Sumário
+
+- [👋 Sobre mim](#-sobre-mim)
+- [⭐ Projetos em destaque](#-projetos-em-destaque)
+- [📂 Todos os projetos](#-todos-os-projetos)
+- [🛠️ Tecnologias](#%EF%B8%8F-tecnologias)
+- [🌱 Aprendendo agora](#-aprendendo-agora)
+- [📊 GitHub em números](#-github-em-números)
+- [📫 Entre em contato](#-entre-em-contato)
+
 ## 👋 Sobre mim
 
 Sou estudante de Informática para Internet e desenvolvedor Front-end em formação. Gosto de criar páginas rápidas, responsivas e fáceis de usar, cuidando dos detalhes do layout e da legibilidade do código.
@@ -22,9 +35,9 @@ Sou estudante de Informática para Internet e desenvolvedor Front-end em formaç
 - 🎓 Técnico em Informática para Internet no IFRN (em andamento)
 - 🤝 Experiência em equipe com pull requests, ajustes de layout e carrinho em JavaScript
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0E3333,100:00E5FF&height=3" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0E3333,100:00FFFF&height=3" width="100%" alt="" />
 
-## ✨ Projetos em destaque
+## ⭐ Projetos em destaque
 
 <table>
   <tr>
@@ -56,16 +69,40 @@ Sou estudante de Informática para Internet e desenvolvedor Front-end em formaç
   </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0E3333,100:00E5FF&height=3" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0E3333,100:00FFFF&height=3" width="100%" alt="" />
 
 ## 📂 Todos os projetos
 
-| Projeto | Descrição | Linguagens | Repositório | Site |
-|---|---|---|---|---|
-| MixBite | Site de restaurante com carrinho | HTML, CSS, JavaScript | [Código](https://github.com/ArthurdevjuniorIA/Site-Mixbite-Restaurante) | [Acessar](https://arthurdevjunioria.github.io/MixBite/) |
-| Projeto Android | História do mascote do Android | HTML, CSS | [Código](https://github.com/Marcuspdev/projeto-android) | [Acessar](https://marcuspdev.github.io/projeto-android/) |
-| Nado Livre | Controle de toalhas de uma escola de natação | Python | — | — |
-| Missão Level Up | Roadmap gamificado de Front-end | HTML, CSS, JavaScript | [Código](https://github.com/Marcuspdev/project-mission_level_up) | — |
+<details>
+<summary><b>🍔 MixBite</b></summary>
+<br />
+<p>Site de restaurante com cardápio, cards de lanches e carrinho em JavaScript. Projeto em equipe.</p>
+<p><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS3" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /></p>
+<a href="https://github.com/ArthurdevjuniorIA/Site-Mixbite-Restaurante">Ver código →</a> · <a href="https://arthurdevjunioria.github.io/MixBite/">Ver site →</a>
+</details>
+
+<details>
+<summary><b>🤖 Projeto Android</b></summary>
+<br />
+<p>Página responsiva com foco em HTML5 semântico e estilização em CSS3.</p>
+<p><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS3" /></p>
+<a href="https://github.com/Marcuspdev/projeto-android">Ver código →</a> · <a href="https://marcuspdev.github.io/projeto-android/">Ver site →</a>
+</details>
+
+<details>
+<summary><b>🏊 Nado Livre</b></summary>
+<br />
+<p>Sistema em Python para controlar as toalhas de uma escola de natação. Projeto em equipe.</p>
+<p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /></p>
+</details>
+
+<details>
+<summary><b>🛸 Missão Level Up</b></summary>
+<br />
+<p>Roadmap gamificado de Front-end inspirado em Stranger Things. Projeto em equipe, no qual cuidei da lógica em JavaScript e do DOM.</p>
+<p><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS3" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /></p>
+<a href="https://github.com/Marcuspdev/project-mission_level_up">Ver código →</a>
+</details>
 
 ## 🛠️ Tecnologias
 
@@ -88,8 +125,8 @@ Sou estudante de Informática para Internet e desenvolvedor Front-end em formaç
 ## 📊 GitHub em números
 
 <div align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Marcuspdev&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0E3333&title_color=00E5FF&text_color=ffffff&icon_color=00E5FF" alt="Estatísticas do GitHub" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Marcuspdev&layout=compact&langs_count=8&hide_border=true&bg_color=0E3333&title_color=00E5FF&text_color=ffffff" alt="Linguagens mais usadas" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Marcuspdev&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0E3333&title_color=00FFFF&text_color=ffffff&icon_color=00FFFF" alt="Estatísticas do GitHub" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Marcuspdev&layout=compact&langs_count=8&hide_border=true&bg_color=0E3333&title_color=00FFFF&text_color=ffffff" alt="Linguagens mais usadas" />
 </div>
 
 ## 📫 Entre em contato
@@ -105,5 +142,5 @@ Estou aberto a estágio, colaborações e novos projetos. Fale comigo:
 
 <div align="center">
   <p><em>"Um passo de cada vez, mas sempre em frente."</em></p>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E3333,100:00E5FF&height=120&section=footer" width="100%" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E3333,100:00FFFF&height=120&section=footer" width="100%" alt="" />
 </div>
