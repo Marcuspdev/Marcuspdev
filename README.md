@@ -54,17 +54,19 @@ Sou estudante de Informática para Internet e desenvolvedor Front-end em formaç
       <a href="https://github.com/Marcuspdev/projeto-android">Ver código →</a> · <a href="https://marcuspdev.github.io/projeto-android/">Ver site →</a>
     </td>
   </tr>
+
   <tr>
     <td width="50%" valign="top">
-      <h3>🏊 Nado Livre</h3>
-      <p>Sistema em Python para controlar as toalhas de uma escola de natação. Projeto em equipe.</p>
-      <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /></p>
+      <h3>🌐 HTML & CSS</h3>
+      <p>Exercícios e desafios do Curso de HTML5 e CSS3, do Curso em Vídeo, com o professor Gustavo Guanabara.</p>
+      <p><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS3" /></p>
+      <a href="https://github.com/Marcuspdev/html-css">Ver código →</a> · <a href="https://marcuspdev.github.io/html-css/">Ver site →</a>
     </td>
     <td width="50%" valign="top">
       <h3>🛸 Missão Level Up</h3>
       <p>Roadmap gamificado de Front-end inspirado em Stranger Things. Projeto em equipe, no qual cuidei da lógica em JavaScript e do DOM.</p>
       <p><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS3" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /></p>
-      <a href="https://github.com/Marcuspdev/project-mission_level_up">Ver código →</a>
+      <a href="https://github.com/Marcuspdev/project-mission_level_up">Ver código →</a> · <a href="https://marcuspdev.github.io/project-mission_level_up/">Ver site →</a>
     </td>
   </tr>
 </table>
@@ -90,10 +92,11 @@ Sou estudante de Informática para Internet e desenvolvedor Front-end em formaç
 </details>
 
 <details>
-<summary><b>🏊 Nado Livre</b></summary>
+<summary><b>🌐 HTML & CSS</b></summary>
 <br />
-<p>Sistema em Python para controlar as toalhas de uma escola de natação. Projeto em equipe.</p>
-<p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /></p>
+<p>Exercícios e desafios do Curso de HTML5 e CSS3, do Curso em Vídeo, com o professor Gustavo Guanabara.</p>
+<p><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS3" /></p>
+<a href="https://github.com/Marcuspdev/projeto-android">Ver código →</a> · <a href="https://marcuspdev.github.io/projeto-android/">Ver site →</a>
 </details>
 
 <details>
@@ -102,6 +105,13 @@ Sou estudante de Informática para Internet e desenvolvedor Front-end em formaç
 <p>Roadmap gamificado de Front-end inspirado em Stranger Things. Projeto em equipe, no qual cuidei da lógica em JavaScript e do DOM.</p>
 <p><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS3" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /></p>
 <a href="https://github.com/Marcuspdev/project-mission_level_up">Ver código →</a>
+</details>
+
+<details>
+<summary><b>🏊 Nado Livre</b></summary>
+<br />
+<p>Sistema em Python para controlar as toalhas de uma escola de natação. Projeto em equipe.</p>
+<p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /></p>
 </details>
 
 ## 🛠️ Tecnologias
