@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E3333,100:00E5FF&height=240&section=header&text=Marcus%20Paulo&fontSize=68&fontColor=ffffff&fontAlignY=38&fontStyle=bold&desc=Desenvolvedor%20Front-end&descSize=20&descAlignY=58&descColor=ffffffaa&animation=fadeIn&stroke=ffffff&strokeWidth=2" width="100%" alt="Banner de Marcus Paulo" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E3333,100:00FFFF&height=240&section=header&text=Marcus%20Paulo&fontSize=68&fontColor=ffffff&fontAlignY=38&fontStyle=bold&desc=Desenvolvedor%20Front-end&descSize=20&descAlignY=58&descColor=ffffffaa&animation=fadeIn&stroke=ffffff&strokeWidth=2" width="100%" alt="Banner de Marcus Paulo" />
 </div>
 
 <div align="center">
