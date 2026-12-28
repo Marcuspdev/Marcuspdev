@@ -46,7 +46,7 @@ Sou estudante de Informática para Internet e desenvolvedor Front-end em formaç
       <h3>🍔 MixBite</h3>
       <p>Site de restaurante com cardápio, cards de lanches e carrinho em JavaScript. Projeto em equipe.</p>
       <p><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS3" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /></p>
-      <a href="https://github.com/ArthurdevjuniorIA/Site-Mixbite-Restaurante">Ver código →</a> · <a href="https://arthurdevjunioria.github.io/MixBite/">Ver site →</a>
+      <a href="https://github.com/ArthurdevjuniorIA/Site-Mixbite-Restaurante">Ver código →</a> · <a href="https://arthurdevjunioria.github.io/Site-Mixbite-Restaurante/">Ver site →</a>
     </td>
     <td width="50%" valign="top">
       <h3>🤖 Projeto Android</h3>
@@ -101,7 +101,7 @@ Sou estudante de Informática para Internet e desenvolvedor Front-end em formaç
 <br />
 <p>Site de restaurante com cardápio, cards de lanches e carrinho em JavaScript. Projeto em equipe.</p>
 <p><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS3" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /></p>
-<a href="https://github.com/ArthurdevjuniorIA/Site-Mixbite-Restaurante">Ver código →</a> · <a href="https://arthurdevjunioria.github.io/MixBite/">Ver site →</a>
+<a href="https://github.com/ArthurdevjuniorIA/Site-Mixbite-Restaurante">Ver código →</a> · <a href="https://arthurdevjunioria.github.io/Site-Mixbite-Restaurante/">Ver site →</a>
 </details>
 
 <details>
