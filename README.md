@@ -144,7 +144,7 @@ Sou estudante de Informática para Internet e desenvolvedor Front-end em formaç
 ## 📊 GitHub em números
 
 <div align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Marcuspdev&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&cache_seconds=60&bg_color=0E3333&title_color=00FFFF&text_color=ffffff&icon_color=00FFFF" alt="Estatísticas do GitHub" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Marcuspdev&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0E3333&title_color=00FFFF&text_color=ffffff&icon_color=00FFFF" alt="Estatísticas do GitHub" />
   <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Marcuspdev&layout=compact&langs_count=8&hide_border=true&bg_color=0E3333&title_color=00FFFF&text_color=ffffff" alt="Linguagens mais usadas" />
 </div>
 
