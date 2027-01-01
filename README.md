@@ -147,7 +147,7 @@ Sou estudante de Informática para Internet e desenvolvedor Front-end em formaç
   <img height="165" src="./profile/stats.svg" alt="Estatísticas do GitHub" />
   <img height="165" src="./profile/top-langs.svg" alt="Linguagens mais usadas" />
   <br />
-  <img height="165" src="https://streak-stats.demolab.com?user=Marcuspdev&locale=pt_BR&hide_border=true&background=0E3333&ring=00FFFF&fire=00FFFF&currStreakLabel=00FFFF&sideNums=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&dates=FFFFFF&v=2" alt="Total de contribuições e sequência" />
+  <img height="165" src="https://streak-stats.demolab.com?user=Marcuspdev&locale=pt_BR&hide_border=true&background=0E3333&ring=00FFFF&fire=00FFFF&currStreakLabel=00FFFF&sideNums=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&dates=FFFFFF" alt="Total de contribuições e sequência" />
 </div>
 
 ## 📫 Entre em contato
